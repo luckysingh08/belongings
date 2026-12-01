@@ -1,0 +1,6 @@
+{
+  "name": "Beyond the Horizon",
+  "description": "An interactive cinematic 3D journey through blooming flower fields, sunlit mountain peaks, and a vast desert where hope takes root.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
